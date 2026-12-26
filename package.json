@@ -1,0 +1,139 @@
+{
+  "name": "cactus-canyon-remake-scoreboard",
+  "productName": "Pin Stream",
+  "desktopName": "cactus-canyon-remake-scoreboard.desktop",
+  "private": true,
+  "version": "0.4.0",
+  "description": "Live scoreboard for the Cactus Canyon Remake, read from the HDMI picture",
+  "author": "druckgott",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "main": "dist/desktop/main.cjs",
+  "scripts": {
+    "build": "vite build && npm run build:desktop && node scripts/licenses.ts",
+    "build:desktop": "esbuild src/desktop/main.ts --bundle --platform=node --format=cjs --target=node22 --external:electron --external:onnxruntime-node --outfile=dist/desktop/main.cjs --metafile=dist/desktop-meta.json",
+    "dev": "node scripts/dev.ts",
+    "start": "npm run build && node src/cli/main.ts ui",
+    "desktop": "npm run build && electron .",
+    "dist": "npm run build && electron-builder",
+    "cli": "node src/cli/main.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.ui.json",
+    "lint": "oxlint"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource/rye": "5.3.1",
+    "@heroui/react": "3.2.8",
+    "@heroui/styles": "3.2.8",
+    "@tailwindcss/vite": "4.3.3",
+    "@types/node": "26.6.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "electron": "44.10.0",
+    "electron-builder": "26.17.0",
+    "electron-updater": "6.8.10",
+    "esbuild": "0.28.2",
+    "oxlint": "1.87.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "6.0.3",
+    "vite": "8.3.4",
+    "vitest": "5.0.3"
+  },
+  "build": {
+    "afterPack": "scripts/after-pack.ts",
+    "appId": "io.github.druckgott.pin-stream",
+    "files": [
+      "dist/ui/**",
+      "dist/desktop/**",
+      "src/voices/**",
+      "!**/onnxruntime-node/bin/napi-v6/!(${platform})/**",
+      "!**/onnxruntime-node/bin/napi-v6/*/!(${arch})/**",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "dist/THIRD_PARTY_LICENSES.txt",
+        "to": "THIRD_PARTY_LICENSES.txt"
+      }
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "electronFuses": {
+      "runAsNode": false,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "enableEmbeddedAsarIntegrityValidation": true,
+      "onlyLoadAppFromAsar": true,
+      "grantFileProtocolExtraPrivileges": false
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "identity": "-",
+      "hardenedRuntime": false,
+      "category": "public.app-category.utilities",
+      "extendInfo": {
+        "NSCameraUsageDescription": "Pin Stream reads the scores from the picture of your capture card."
+      },
+      "artifactName": "cactus-canyon-remake-scoreboard-macos-${arch}-v${version}.${ext}"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "cactus-canyon-remake-scoreboard-win64-portable-v${version}.${ext}"
+    },
+    "nsis": {
+      "artifactName": "cactus-canyon-remake-scoreboard-win64-v${version}.${ext}",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "druckgott",
+      "repo": "cactus-canyon-remake-scoreboard"
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "category": "Utility",
+      "artifactName": "cactus-canyon-remake-scoreboard-linux-v${version}.${ext}",
+      "syncDesktopName": true
+    }
+  },
+  "dependencies": {
+    "onnxruntime-node": "1.31.1"
+  }
+}

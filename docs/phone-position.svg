@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1130" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Where to put the phone</title>
+<desc id="d">Pinball machine from above, from the side and from the front. The phone stands on a tripod beside the cabinet, left or right, next to the player, about one metre from the display and roughly at its height.</desc>
+<rect x="0.0" y="0.0" width="1200.0" height="1130.0" fill="#fbf8f1" rx="18"/>
+<text x="40" y="52" font-size="28" text-anchor="start" fill="#22252b" font-weight="700">Where to put the phone</text>
+<rect x="40.0" y="72.0" width="18.0" height="18.0" fill="#2f9e44" rx="4" fill-opacity="0.75"/>
+<text x="66" y="87" font-size="15" text-anchor="start" fill="#22252b" font-weight="400">good</text>
+<rect x="130.0" y="72.0" width="18.0" height="18.0" fill="#f2b01e" rx="4" fill-opacity="0.75"/>
+<text x="156" y="87" font-size="15" text-anchor="start" fill="#22252b" font-weight="400">can work</text>
+<rect x="255.0" y="72.0" width="18.0" height="18.0" fill="#d9480f" rx="4" fill-opacity="0.75"/>
+<text x="281" y="87" font-size="15" text-anchor="start" fill="#22252b" font-weight="400">does not work</text>
+<text x="40" y="135" font-size="20" text-anchor="start" fill="#22252b" font-weight="700">From above</text>
+<path d="M127.7,245.4 L4.6,267.1 A300.0,300.0 0 0 0 87.9,427.1 L176.3,338.7 A175.0,175.0 0 0 1 127.7,245.4 Z" fill="#d9480f" fill-opacity="0.5"/>
+<path d="M176.3,338.7 L87.9,427.1 A300.0,300.0 0 0 0 127.9,460.7 L199.6,358.4 A175.0,175.0 0 0 1 176.3,338.7 Z" fill="#f2b01e" fill-opacity="0.5"/>
+<path d="M199.6,358.4 L127.9,460.7 A300.0,300.0 0 0 0 472.1,460.7 L400.4,358.4 A175.0,175.0 0 0 1 199.6,358.4 Z" fill="#2f9e44" fill-opacity="0.5"/>
+<path d="M400.4,358.4 L472.1,460.7 A300.0,300.0 0 0 0 512.1,427.1 L423.7,338.7 A175.0,175.0 0 0 1 400.4,358.4 Z" fill="#f2b01e" fill-opacity="0.5"/>
+<path d="M423.7,338.7 L512.1,427.1 A300.0,300.0 0 0 0 595.4,267.1 L472.3,245.4 A175.0,175.0 0 0 1 423.7,338.7 Z" fill="#d9480f" fill-opacity="0.5"/>
+<path d="M87.9,427.1 L61.4,453.6 A337.5,337.5 0 0 0 538.6,453.6 L512.1,427.1 A300.0,300.0 0 0 1 87.9,427.1 Z" fill="#f2b01e" fill-opacity="0.5"/>
+<path d="M220.5,294.5 L176.3,338.7 A175.0,175.0 0 0 0 423.7,338.7 L379.5,294.5 A112.5,112.5 0 0 1 220.5,294.5 Z" fill="#f2b01e" fill-opacity="0.5"/>
+<rect x="208.8" y="152.5" width="182.5" height="62.5" fill="#4a3b2f" rx="4"/>
+<rect x="230.0" y="215.0" width="140.0" height="287.5" fill="#8a6a4a" rx="4" fill-opacity="0.92"/>
+<rect x="237.5" y="219.0" width="125.0" height="265.0" fill="#cfe3dc" rx="3"/>
+<rect x="238.8" y="209.0" width="122.5" height="8.0" fill="#ff9d2e" />
+<text x="300" y="189" font-size="14" text-anchor="middle" fill="#fff" font-weight="400">head with the display</text>
+<text x="300" y="345" font-size="14" text-anchor="middle" fill="#22252b" font-weight="400">playfield</text>
+<path d="M234.8,497.6 L201.6,641.3 A437.5,437.5 0 0 0 398.4,641.3 L365.2,497.6 A290.0,290.0 0 0 1 234.8,497.6 Z" fill="#d9480f" fill-opacity="0.75"/>
+<ellipse cx="300" cy="565" rx="58" ry="30" fill="#3b5b92"/><circle cx="300" cy="560" r="25" fill="#e6b88f"/>
+<line x1="247.5" y1="557.5" x2="230.0" y2="497.5" stroke="#3b5b92" stroke-width="13" stroke-linecap="round" />
+<line x1="352.5" y1="557.5" x2="370.0" y2="497.5" stroke="#3b5b92" stroke-width="13" stroke-linecap="round" />
+<text x="300" y="620" font-size="15" text-anchor="middle" fill="#fff" font-weight="600">player</text>
+<line x1="180.0" y1="435.0" x2="180.0" y2="469.0" stroke="#22252b" stroke-width="4" stroke-linecap="round" />
+<line x1="180.0" y1="435.0" x2="150.6" y2="418.0" stroke="#22252b" stroke-width="4" stroke-linecap="round" />
+<line x1="180.0" y1="435.0" x2="209.4" y2="418.0" stroke="#22252b" stroke-width="4" stroke-linecap="round" />
+<line x1="180.0" y1="435.0" x2="300.0" y2="215.0" stroke="#22252b" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 6"/>
+<circle cx="180" cy="435" r="13" fill="#22252b" stroke="#fff" stroke-width="3"/>
+<line x1="420.0" y1="435.0" x2="420.0" y2="469.0" stroke="#22252b" stroke-width="4" stroke-linecap="round" />
+<line x1="420.0" y1="435.0" x2="390.6" y2="418.0" stroke="#22252b" stroke-width="4" stroke-linecap="round" />
+<line x1="420.0" y1="435.0" x2="449.4" y2="418.0" stroke="#22252b" stroke-width="4" stroke-linecap="round" />
+<line x1="420.0" y1="435.0" x2="300.0" y2="215.0" stroke="#22252b" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 6"/>
+<circle cx="420" cy="435" r="13" fill="#22252b" stroke="#fff" stroke-width="3"/>
+<text x="444" y="467" font-size="15" text-anchor="start" fill="#22252b" font-weight="600">tripod</text>
+<text x="156" y="467" font-size="15" text-anchor="end" fill="#22252b" font-weight="600">or here</text>
+<text x="620" y="135" font-size="20" text-anchor="start" fill="#22252b" font-weight="700">From the side</text>
+<path d="M869.8,408.6 L966.0,475.9 A282.0,282.0 0 0 0 966.0,152.5 L869.8,219.8 A164.5,164.5 0 0 1 869.8,408.6 Z" fill="#2f9e44" fill-opacity="0.5"/>
+<path d="M966.0,475.9 L994.9,496.2 A317.2,317.2 0 0 0 994.9,132.2 L966.0,152.5 A282.0,282.0 0 0 1 966.0,475.9 Z" fill="#f2b01e" fill-opacity="0.5"/>
+<path d="M821.6,374.9 L869.8,408.6 A164.5,164.5 0 0 0 869.8,219.8 L821.6,253.5 A105.8,105.8 0 0 1 821.6,374.9 Z" fill="#f2b01e" fill-opacity="0.5"/>
+<line x1="620.0" y1="615.0" x2="1170.0" y2="615.0" stroke="#9a9489" stroke-width="3" stroke-linecap="round" />
+<rect x="676.2" y="161.4" width="58.8" height="188.0" fill="#4a3b2f" rx="4"/>
+<polygon points="676.2,349.4 735.0,349.4 1005.2,389.4 1005.2,483.4 676.2,483.4" fill="#8a6a4a" />
+<line x1="688.0" y1="483.4" x2="688.0" y2="610.3" stroke="#777" stroke-width="7" stroke-linecap="round" />
+<line x1="988.8" y1="483.4" x2="988.8" y2="610.3" stroke="#777" stroke-width="7" stroke-linecap="round" />
+<rect x="731.5" y="297.8" width="8.0" height="32.9" fill="#ff9d2e" />
+<text x="706" y="239" font-size="14" text-anchor="middle" fill="#fff" font-weight="400">head</text>
+<text x="824" y="436" font-size="14" text-anchor="middle" fill="#fff" font-weight="400">cabinet</text>
+<circle cx="1064" cy="227" r="25" fill="#e6b88f"/>
+<line x1="1064.0" y1="278.9" x2="1064.0" y2="398.8" stroke="#3b5b92" stroke-width="42" stroke-linecap="round" />
+<line x1="1064.0" y1="427.0" x2="1064.0" y2="600.9" stroke="#2d4470" stroke-width="30" stroke-linecap="round" />
+<line x1="1058.0" y1="295.4" x2="1000.5" y2="384.7" stroke="#3b5b92" stroke-width="13" stroke-linecap="round" />
+<text x="1064" y="333" font-size="14" text-anchor="middle" fill="#fff" font-weight="600">player</text>
+<line x1="941.8" y1="403.5" x2="885.4" y2="612.6" stroke="#22252b" stroke-width="5" stroke-linecap="round" />
+<line x1="941.8" y1="403.5" x2="941.8" y2="612.6" stroke="#22252b" stroke-width="5" stroke-linecap="round" />
+<line x1="941.8" y1="403.5" x2="998.2" y2="612.6" stroke="#22252b" stroke-width="5" stroke-linecap="round" />
+<line x1="941.8" y1="328.3" x2="941.8" y2="403.5" stroke="#22252b" stroke-width="6" stroke-linecap="round" />
+<line x1="941.8" y1="328.3" x2="737.4" y2="314.2" stroke="#22252b" stroke-width="2" stroke-linecap="round" stroke-dasharray="7 6"/>
+<rect x="936.8" y="311.3" width="10.0" height="34.0" fill="#22252b" rx="3" stroke="#fff" stroke-width="2"/>
+<text x="813" y="300" font-size="15" text-anchor="middle" fill="#22252b" font-weight="600">about 1 m</text>
+<text x="946" y="302" font-size="14" text-anchor="middle" fill="#22252b" font-weight="600">phone</text>
+<text x="40" y="672" font-size="20" text-anchor="start" fill="#22252b" font-weight="700">From the front</text>
+<line x1="60.0" y1="1090.0" x2="480.0" y2="1090.0" stroke="#9a9489" stroke-width="3" stroke-linecap="round" />
+<rect x="193.3" y="684.7" width="153.3" height="168.0" fill="#4a3b2f" rx="4"/>
+<rect x="200.7" y="693.1" width="138.6" height="88.2" fill="#d98a3d" rx="3"/>
+<rect x="218.6" y="806.5" width="102.9" height="29.4" fill="#15110d" stroke="#ff9d2e" stroke-width="2"/>
+<text x="270" y="828" font-size="17" text-anchor="middle" fill="#ff9d2e" font-weight="700">1,438,950</text>
+<polygon points="219.6,852.7 320.4,852.7 328.8,880.0 211.2,880.0" fill="#cfe3dc" />
+<rect x="211.2" y="880.0" width="117.6" height="92.4" fill="#8a6a4a" rx="3"/>
+<line x1="217.5" y1="972.4" x2="217.5" y2="1085.8" stroke="#777" stroke-width="7" stroke-linecap="round" />
+<line x1="160.8" y1="901.0" x2="131.4" y2="1087.9" stroke="#22252b" stroke-width="5" stroke-linecap="round" />
+<line x1="160.8" y1="901.0" x2="160.8" y2="1087.9" stroke="#22252b" stroke-width="5" stroke-linecap="round" />
+<line x1="160.8" y1="901.0" x2="190.2" y2="1087.9" stroke="#22252b" stroke-width="5" stroke-linecap="round" />
+<line x1="160.8" y1="833.8" x2="160.8" y2="901.0" stroke="#22252b" stroke-width="6" stroke-linecap="round" />
+<rect x="141.8" y="823.8" width="38.0" height="20.0" fill="#22252b" rx="4" stroke="#fff" stroke-width="2"/>
+<line x1="322.5" y1="972.4" x2="322.5" y2="1085.8" stroke="#777" stroke-width="7" stroke-linecap="round" />
+<line x1="379.2" y1="901.0" x2="349.8" y2="1087.9" stroke="#22252b" stroke-width="5" stroke-linecap="round" />
+<line x1="379.2" y1="901.0" x2="379.2" y2="1087.9" stroke="#22252b" stroke-width="5" stroke-linecap="round" />
+<line x1="379.2" y1="901.0" x2="408.6" y2="1087.9" stroke="#22252b" stroke-width="5" stroke-linecap="round" />
+<line x1="379.2" y1="833.8" x2="379.2" y2="901.0" stroke="#22252b" stroke-width="6" stroke-linecap="round" />
+<rect x="360.2" y="823.8" width="38.0" height="20.0" fill="#22252b" rx="4" stroke="#fff" stroke-width="2"/>
+<ellipse cx="270" cy="922" rx="50" ry="164" fill="#3b5b92" fill-opacity="0.22" stroke="#3b5b92" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="270" y="935" font-size="15" text-anchor="middle" fill="#fff" font-weight="600">player</text>
+<rect x="510.0" y="668.0" width="650.0" height="425.0" fill="#fff" rx="14" stroke="#e2dccd" stroke-width="2"/>
+<text x="536" y="706" font-size="20" text-anchor="start" fill="#22252b" font-weight="700">In short</text>
+<circle cx="546" cy="737" r="8" fill="#2f9e44"/>
+<text x="566" y="742" font-size="17" text-anchor="start" fill="#22252b" font-weight="400">Beside the cabinet, left or right, between head and player</text>
+<circle cx="546" cy="771" r="8" fill="#2f9e44"/>
+<text x="566" y="776" font-size="17" text-anchor="start" fill="#22252b" font-weight="400">Phone sideways, 70 to 120 cm from the display</text>
+<circle cx="546" cy="805" r="8" fill="#2f9e44"/>
+<text x="566" y="810" font-size="17" text-anchor="start" fill="#22252b" font-weight="400">Up to about 35° to the side, above or below the display</text>
+<circle cx="546" cy="839" r="8" fill="#2f9e44"/>
+<text x="566" y="844" font-size="17" text-anchor="start" fill="#22252b" font-weight="400">Lens looks past the player's arms, nobody walks through</text>
+<circle cx="546" cy="873" r="8" fill="#f2b01e"/>
+<text x="566" y="878" font-size="17" text-anchor="start" fill="#22252b" font-weight="400">35 to 45° to the side: the display is not always found</text>
+<circle cx="546" cy="907" r="8" fill="#f2b01e"/>
+<text x="566" y="912" font-size="17" text-anchor="start" fill="#22252b" font-weight="400">Further away than 120 cm: the dots get too small</text>
+<circle cx="546" cy="941" r="8" fill="#f2b01e"/>
+<text x="566" y="946" font-size="17" text-anchor="start" fill="#22252b" font-weight="400">A little blurred: clean the lens, tap the display to focus</text>
+<circle cx="546" cy="975" r="8" fill="#d9480f"/>
+<text x="566" y="980" font-size="17" text-anchor="start" fill="#22252b" font-weight="400">Behind the player: head and shoulders cover the display</text>
+<circle cx="546" cy="1009" r="8" fill="#d9480f"/>
+<text x="566" y="1014" font-size="17" text-anchor="start" fill="#22252b" font-weight="400">More than 45° to the side</text>
+<circle cx="546" cy="1043" r="8" fill="#d9480f"/>
+<text x="566" y="1048" font-size="17" text-anchor="start" fill="#22252b" font-weight="400">In the hand: a tripod must hold the phone still</text>
+<text x="1160" y="1116" font-size="13" text-anchor="end" fill="#6b665c" font-weight="400">Sizes are approximate. Computed from one real phone video, not filmed at every spot.</text>
+</svg>

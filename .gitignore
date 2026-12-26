@@ -1,0 +1,64 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Secrets: they belong in the password manager
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets.json
+
+# Claude Code: settings and project skills stay local
+.claude/
+
+# Control screenshots, regenerated any time
+tools/shots/
+
+# Third-party templates (list in context/references/README.md)
+context/references/*
+!context/references/README.md
+
+# Python bytecode, written when a script is imported
+__pycache__/
+
+# Project type: build output, dependencies, runtime data
+.venv/
+data/
+Aufnahmen/
+.statistic_claude/
+
+# Electron app
+node_modules/
+dist/
+release/
+
+# Voice workshop: models, packages, third-party code and generated pages stay local
+tools/voices/modelle/
+tools/voices/venv/
+tools/voices/quelle/
+tools/voices/zwischen/
+tools/voices/hoerproben/*
+!tools/voices/hoerproben/erfunden/
+!tools/voices/hoerproben/runde3/
+tools/voices/hoerproben/runde3/gleich/
+tools/voices/*.log
+tools/voices/rust/

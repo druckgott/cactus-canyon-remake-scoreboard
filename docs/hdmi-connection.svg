@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">How the HDMI picture gets to the computer</title>
+<desc id="d">Before: the machine's computer is connected straight to its display. With Pin Stream: the cable goes into a passive splitter behind the display. Output 2 runs on to the display, output 1 is tapped for the USB capture card, which plugs into the computer with Pin Stream.</desc>
+<defs>
+<marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 10 5 0 10z" fill="#e8830c"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 10 5 0 10z" fill="#2563a8"/></marker>
+</defs>
+<rect width="1200" height="760" rx="18" fill="#fbf8f1"/>
+<g fill="#22252b">
+<text x="40" y="52" font-size="28" font-weight="700">How the HDMI picture gets to the computer</text>
+<g font-size="15">
+<path d="M40 82h44" stroke="#e8830c" stroke-width="7"/><text x="94" y="87">picture for the display, passed through</text>
+<path d="M400 82h44" stroke="#2563a8" stroke-width="7"/><text x="454" y="87">copy for Pin Stream, tapped</text>
+</g>
+<text x="40" y="140" font-size="20" font-weight="700">Before</text>
+<text x="40" y="308" font-size="20" font-weight="700">With Pin Stream</text>
+</g>
+<!-- before -->
+<rect x="70" y="160" width="230" height="90" rx="10" fill="#4a3b2f"/>
+<rect x="830" y="160" width="300" height="90" rx="10" fill="#15110d" stroke="#ff9d2e" stroke-width="3"/>
+<path d="M300 205H818" stroke="#e8830c" stroke-width="7" marker-end="url(#o)"/>
+<!-- head of the machine -->
+<rect x="40" y="326" width="1120" height="210" rx="14" fill="#efe6d6" stroke="#a8977c" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="60" y="354" font-size="15" fill="#6b5b43">inside the head of the machine</text>
+<rect x="70" y="380" width="230" height="100" rx="10" fill="#4a3b2f"/>
+<path d="M300 430H458" stroke="#e8830c" stroke-width="7" marker-end="url(#o)"/>
+<rect x="470" y="370" width="220" height="120" rx="16" fill="#22252b" stroke="#1e88d8" stroke-width="7"/>
+<path d="M690 430H818" stroke="#e8830c" stroke-width="7" marker-end="url(#o)"/>
+<rect x="830" y="380" width="300" height="100" rx="10" fill="#15110d" stroke="#ff9d2e" stroke-width="3"/>
+<!-- tapped -->
+<path d="M580 494V606" stroke="#2563a8" stroke-width="7" marker-end="url(#b)"/>
+<rect x="556" y="522" width="48" height="28" rx="5" fill="#fff" stroke="#22252b" stroke-width="3"/>
+<rect x="470" y="618" width="220" height="80" rx="10" fill="#2563a8"/>
+<path d="M690 658H818" stroke="#2563a8" stroke-width="7" marker-end="url(#b)"/>
+<rect x="830" y="604" width="300" height="104" rx="10" fill="#1d1638" stroke="#f2b01e" stroke-width="3"/>
+<g text-anchor="middle" fill="#fff" font-size="17" font-weight="600">
+<text x="185" y="211">computer of the machine</text>
+<text x="185" y="436">computer of the machine</text>
+<text x="980" y="201">display of the machine</text><text x="980" y="232" font-size="22" fill="#ff9d2e" font-weight="700">1,438,950</text>
+<text x="980" y="420">display of the machine</text><text x="980" y="454" font-size="22" fill="#ff9d2e" font-weight="700">1,438,950</text>
+<text x="580" y="424">passive HDMI splitter</text><text x="580" y="450" font-size="14" font-weight="400">POWER stays empty</text>
+<text x="580" y="654">USB capture card</text><text x="580" y="678" font-size="14" font-weight="400">works like a webcam</text>
+<text x="980" y="644">your computer</text><text x="980" y="668" font-size="14" font-weight="400">with Pin Stream</text><text x="980" y="692" font-size="14" font-weight="400" fill="#f2b01e">phones and tablets watch over Wi-Fi</text>
+</g>
+<g font-size="14" fill="#22252b" text-anchor="middle">
+<text x="559" y="190">HDMI cable</text>
+<text x="380" y="414">HDMI cable</text><text x="428" y="455" font-size="12" font-weight="700">INPUT</text>
+<text x="752" y="414">short cable</text><text x="735" y="455" font-size="12" font-weight="700">OUTPUT 2</text>
+<text x="752" y="642">USB</text>
+</g>
+<text x="592" y="512" font-size="12" font-weight="700" fill="#22252b">OUTPUT 1</text>
+<text x="616" y="559" font-size="14" fill="#22252b">HDMI socket in the wall of the head (optional), to plug in from outside</text>
+<text x="60" y="640" font-size="15" fill="#22252b"><tspan x="60">The display keeps working as before,</tspan><tspan x="60" dy="22">also when the capture card or your</tspan><tspan x="60" dy="22">computer is not connected.</tspan></text>
+</svg>

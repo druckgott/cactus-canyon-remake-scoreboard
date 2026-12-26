@@ -1,0 +1,193 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Two themes: desert day and saloon night. Outside HeroUI's layer, so they win over its defaults. */
+[data-theme="desert"] {
+  color-scheme: light;
+  --background: oklch(0.95 0.025 75);
+  --foreground: oklch(0.28 0.04 45);
+  --surface: oklch(0.985 0.012 85);
+  --surface-secondary: oklch(0.92 0.03 70);
+  --surface-tertiary: oklch(0.89 0.035 70);
+  --overlay: oklch(0.985 0.012 85);
+  --muted: oklch(0.5 0.04 50);
+  --accent: oklch(0.6 0.17 45);
+  --accent-foreground: oklch(0.99 0.01 85);
+  --success: oklch(0.55 0.12 160);
+  --warning: oklch(0.78 0.15 80);
+  --danger: oklch(0.52 0.2 28);
+  --danger-foreground: oklch(0.99 0 0);
+  --default: oklch(0.9 0.03 70);
+  --default-foreground: var(--foreground);
+  --field-background: oklch(0.99 0.008 85);
+  --field-foreground: var(--foreground);
+  --border: oklch(0.82 0.04 65);
+  --separator: oklch(0.86 0.03 65);
+  --focus: var(--accent);
+  --side: oklch(0.36 0.06 45);
+  --side-fg: oklch(0.93 0.03 80);
+  --select: oklch(0.55 0.15 150);
+  --radius: 0.4rem;
+}
+[data-theme="saloon"] {
+  color-scheme: dark;
+  --background: oklch(0.22 0.06 290);
+  --foreground: oklch(0.93 0.03 80);
+  --surface: oklch(0.27 0.06 288);
+  --surface-secondary: oklch(0.32 0.07 288);
+  --surface-tertiary: oklch(0.36 0.07 288);
+  --overlay: oklch(0.29 0.06 288);
+  --muted: oklch(0.76 0.04 290);
+  --accent: oklch(0.72 0.16 55);
+  --accent-foreground: oklch(0.2 0.03 40);
+  --success: oklch(0.78 0.13 165);
+  --warning: oklch(0.82 0.14 85);
+  --danger: oklch(0.66 0.19 28);
+  --danger-foreground: oklch(0.99 0 0);
+  --default: oklch(0.34 0.06 288);
+  --default-foreground: var(--foreground);
+  --field-background: oklch(0.3 0.06 288);
+  --field-foreground: var(--foreground);
+  --border: oklch(0.42 0.07 290);
+  --separator: oklch(0.38 0.07 290);
+  --focus: var(--accent);
+  --side: oklch(0.17 0.04 290);
+  --side-fg: oklch(0.88 0.04 80);
+  --select: oklch(0.84 0.15 150);
+  --radius: 0.4rem;
+}
+/* The score cards look like in the first web page and stay dark in both themes. */
+:root {
+  --score-card: #1b171f;
+  --score-line: #38303f;
+  --score-text: #f3edf5;
+  --score-dim: #a99fb0;
+  --hot: #ff9a5c;
+}
+
+html { scrollbar-gutter: stable; } /* pages with and without a scrollbar start at the same place */
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Inter Variable", system-ui, sans-serif;
+}
+.western {
+  font-family: Rye, serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+/* Sidebar: wood planks */
+.wood {
+  color: var(--side-fg);
+  background:
+    repeating-linear-gradient(90deg, transparent 0 7px, oklch(0 0 0 / 0.03) 7px 8px),
+    repeating-linear-gradient(0deg, var(--side) 0 34px, color-mix(in oklch, var(--side) 94%, black) 34px 35px);
+}
+.brand {
+  font-family: Rye, serif;
+  line-height: 1.12;
+  background: linear-gradient(180deg, oklch(0.96 0.13 100) 0%, oklch(0.74 0.18 60) 45%, oklch(0.58 0.2 35) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-stroke: 0.4px oklch(0.22 0.05 40);
+  filter: drop-shadow(1px 1.5px 0 oklch(0.15 0.03 40));
+}
+.nav-on {
+  background: linear-gradient(180deg, #ffd66b, #d4a017);
+  color: #2b1708;
+  font-weight: 600;
+  box-shadow: 0 2px 0 #6b3f1d;
+}
+
+/* The HDMI plug in the menu. REQ:FR-55 */
+.plug-in-plug { transform: translateX(28px); animation: plug-reach 2.6s ease-in-out infinite; transition: transform 0.5s ease-out; }
+@keyframes plug-reach { 45%, 60% { transform: translateX(12px); } }
+.plug-in-lamp { fill: #4a4252; transition: fill 0.4s; }
+.plug-in-dots circle { animation: plug-dot 1.2s ease-in-out infinite; }
+.plug-in-dots circle:nth-child(2) { animation-delay: 0.2s; }
+.plug-in-dots circle:nth-child(3) { animation-delay: 0.4s; }
+@keyframes plug-dot { 0%, 100% { opacity: 0.25; } 40% { opacity: 1; } }
+.plug-in-check { fill: none; stroke: #4ade80; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; }
+.plug-in-ring { fill: none; stroke: #4ade80; stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center; }
+.plug-in-on .plug-in-plug { transform: none; animation: none; }
+.plug-in-on .plug-in-lamp { fill: #ffd66b; }
+.plug-in-on .plug-in-dots { display: none; }
+.plug-in-on .plug-in-check { opacity: 1; stroke-dashoffset: 0; transition: stroke-dashoffset 0.35s ease 0.4s; }
+.plug-in-on .plug-in-ring { animation: plug-ring 0.8s ease-out 0.5s backwards; }
+@keyframes plug-ring { from { opacity: 0.9; transform: scale(0.6); } to { opacity: 0; transform: scale(1.6); } }
+@media (prefers-reduced-motion: reduce) { .plug-in * { animation: none !important; transition: none !important; } }
+
+/* The desert behind every page: own drawing, colours per theme */
+[data-theme="desert"] .scene {
+  --scene-sky1: oklch(0.86 0.07 230); --scene-sky2: oklch(0.95 0.05 85); --scene-mesa: oklch(0.72 0.09 45); --scene-mesa2: oklch(0.8 0.07 55);
+  --scene-cactus: oklch(0.5 0.09 150); --scene-rail: oklch(0.42 0.03 50); --scene-sleeper: oklch(0.55 0.06 50);
+  --scene-iron: oklch(0.3 0.02 40); --scene-brass: oklch(0.74 0.14 80); --scene-car: oklch(0.45 0.13 30); --scene-smoke: oklch(0.97 0.005 80);
+  --scene-weed: oklch(0.55 0.07 65); --scene-window: oklch(0.85 0.05 85);
+}
+[data-theme="saloon"] .scene {
+  --scene-sky1: oklch(0.16 0.06 285); --scene-sky2: oklch(0.3 0.09 300); --scene-mesa: oklch(0.22 0.05 290); --scene-mesa2: oklch(0.27 0.06 292);
+  --scene-cactus: oklch(0.2 0.04 200); --scene-rail: oklch(0.55 0.03 280); --scene-sleeper: oklch(0.32 0.04 290);
+  --scene-iron: oklch(0.12 0.02 290); --scene-brass: oklch(0.78 0.14 80); --scene-car: oklch(0.32 0.1 20); --scene-smoke: oklch(0.7 0.02 290);
+  --scene-weed: oklch(0.45 0.05 70); --scene-window: oklch(0.85 0.16 80);
+}
+/* the sand; the bar at the bottom of a page stands on it */
+[data-theme="desert"] { --scene-ground: oklch(0.84 0.07 75); }
+[data-theme="saloon"] { --scene-ground: oklch(0.25 0.04 290); }
+[data-theme="desert"] .scene-night, [data-theme="saloon"] .scene-day { display: none; }
+.scene-star { animation: scene-twinkle 3s ease-in-out infinite; }
+@keyframes scene-twinkle { 50% { opacity: 0.25; } }
+.scene-train { transition: transform 0.45s linear; }
+.scene-wheel, .scene-puff, .scene-spin { transform-box: fill-box; transform-origin: center; }
+.scene-running .scene-wheel { animation: scene-spin 0.5s linear infinite; }
+@keyframes scene-spin { to { transform: rotate(360deg); } }
+.scene-puff { animation: scene-puff 2.6s ease-out forwards; }
+.scene-puff-big { animation-duration: 3.2s; }
+@keyframes scene-puff { from { opacity: 0.9; } to { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(var(--s)); } }
+.scene-weed { animation: scene-roll 18s linear infinite; }
+.scene-running .scene-weed, .scene-done .scene-weed { display: none; }
+.scene-spin { animation: scene-spin 1.1s linear infinite; }
+.scene-hop { animation: scene-hop 0.55s ease-in-out infinite alternate; }
+@keyframes scene-roll { 0% { transform: translateX(-40px); } 45%, 100% { transform: translateX(calc(var(--w) * 1px + 40px)); } }
+@keyframes scene-hop { to { transform: translateY(-7px); } }
+.scene-lamp-r, .scene-lamp-g { fill: oklch(0.25 0.01 40); }
+.scene-done .scene-lamp-g { fill: oklch(0.85 0.2 145); filter: drop-shadow(0 0 4px oklch(0.85 0.2 145)); }
+@keyframes scene-blink { 50% { opacity: 0.35; } }
+.scene-beam { opacity: 0.35; }
+@media (prefers-reduced-motion: reduce) {
+  .scene *, .scene-train { animation: none !important; transition: none !important; }
+  .scene-weed { display: none; }
+}
+
+/* Every card has the same frame, title and room inside */
+main .card { padding: 1.25rem; gap: 1rem; border: 1px solid var(--border); }
+main .card__title { font-family: Rye, serif; font-weight: 400; font-size: 1.25rem; letter-spacing: 0.02em; }
+
+/* Scoreboard: big enough to read across the room. REQ:FR-44 */
+.player, .waiting { background: var(--score-card); color: var(--score-text); border: 2px solid var(--score-line); border-radius: 1rem; padding: clamp(0.6rem, 1.5vw, 1.25rem); }
+.player { container-type: inline-size; min-width: 0; }
+.waiting { grid-column: 1 / -1; border-style: dashed; padding-block: clamp(1.5rem, 6vw, 5rem); text-align: center; }
+.waiting b { display: block; font-size: clamp(1.6rem, 4.5vw, 4rem); line-height: 1.2; color: var(--hot); }
+/* --em: width of the widest score in its own font size, so all scores fit and are the same size */
+.score { font-size: min(7rem, 100cqw / var(--em)); font-weight: 800; line-height: 1.15; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--score-dim); }
+.player[data-active="true"] { border-color: var(--hot); }
+.player[data-active="true"] .score { background: linear-gradient(#c77dff, var(--hot)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.player[data-target="true"] { border-style: dashed; border-color: var(--score-text); cursor: pointer; }
+.player[data-late="true"] { animation: late 1s steps(2, jump-none) infinite; }
+@keyframes late { to { background: #a3271f; border-color: var(--score-text); } }
+@media (prefers-reduced-motion: reduce) { .player[data-late="true"] { animation: none; background: #a3271f; } }
+main button, .modal__footer button { min-height: 2.75rem; } /* big enough for a finger. REQ:NFR-5 */
+
+/* a place in the next game */
+.place { display: flex; flex-wrap: wrap; align-items: center; min-width: 0; padding-top: 0.25rem; border: 2px solid var(--border); border-radius: 0.75rem; }
+.place-waiting { border-style: dashed; }
+.place[data-target="true"] { border-style: dashed; border-color: var(--accent); }
+.area-frame {
+  outline: 2px solid var(--accent);
+  background: linear-gradient(#0ff5 1px, transparent 1px) 0 0 / 100% 12.5%, linear-gradient(90deg, #0ff5 1px, transparent 1px) 0 0 / 3.125% 100%;
+}
+.area-frame:focus-visible { outline-width: 4px; }
